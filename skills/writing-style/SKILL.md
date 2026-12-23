@@ -27,9 +27,9 @@ Don't write a paragraph to introduce or explain a diagram or an outline. Add a s
 
 ## Edit for clarity
 
-- Use plain words and active voice. Name the actor when it matters. Explain an unfamiliar term where the reader first needs it.
+- Use plain words the reader already knows, and active voice. Don't invent new concepts, labels, or jargon (say "when to switch", not "flip conditions"; say "customers keep saved cards", not "no re-carding"). When an exact technical term is needed and may be unfamiliar, list it and explain it in plain words where it first appears. In outlines and notes, prefer clear short fragments over stiff textbook-complete grammar. Name the actor when it matters.
 - Split sentences that make two points. Keep a condition or exception with the claim it limits. Don't cut caveats for brevity.
-- Cut scene-setting, praise, filler, repeated conclusions, and generic headings. Avoid slogan contrasts, rhythmic 3-part slogans, comma-chained adjective lists, decorative formatting, and em dashes. In Vietnamese-English mix, keep crisp English phrases (`record usage`) instead of awkward Vietnamese translations.
+- Cut scene-setting, praise, filler, repeated conclusions, and generic headings. Avoid emojis, slogan contrasts, rhythmic 3-part slogans, comma-chained adjective lists, and em dashes. Use bold, italic, and indentation intentionally so the reader can see what to focus on. In Vietnamese-English mix, keep crisp English phrases (`record usage`) instead of awkward Vietnamese translations.
 - Preserve names, numbers, dates, exact quotes, and useful sources. Keep confirmed facts, hypotheses, and unknowns distinct. Label draft wording as a draft.
 - For a timeline, separate what happened, what people decided, and what followed. Don't infer causation from timing alone.
 - Follow the user's requested tone, audience, and format. Keep code, tables, and exact quotes intact when rewriting would change their meaning.
@@ -39,6 +39,7 @@ Don't write a paragraph to introduce or explain a diagram or an outline. Add a s
 - Use `- ` bullets and two spaces per level for a portable outline or Tana Paste. Make the parent lines useful when their branches are collapsed.
 - Write the parent as a label, a `Label: short gloss`, or a question. Examples: `Structure`, `Budgeting: limit how much one can use`, `Should admins change a limit mid-cycle?`. Don't write the parent as an imperative sentence or a rule.
 - Write children as fragments with no trailing period. Use a full sentence only when a definition or a caveat needs one.
+- Break multi-item lists onto indented child lines: never cram 3 or more items into a comma-separated line or parentheses (don't write `Core features: upgrade, proration, schedules, add-ons, one-off`; put `Core features` on the parent and each item on its own child line). Keep items inline only when 2 short items read as one unit.
 - Group siblings by category, such as `Structure`, `Controls`, `Visibility`. Don't turn a description into a checklist of steps unless the content is a procedure.
 - Use symbols for relations: `→` for "leads to" or "then", `⇒` for the conclusion, and `=`, `+`, `>`, `≥` where they read naturally. Example: `Multiple limits for one user → use the highest`.
 - Start a node with a label when it has a role: `[P0]`, `Pros:`, `Cons:`, `Note:`, `Mitigation:`, `Options`.
@@ -46,7 +47,7 @@ Don't write a paragraph to introduce or explain a diagram or an outline. Add a s
 - Give each option a short name. If the name alone doesn't tell what the option is, add a short description after a colon: `Snapshot: freeze the limit at cycle start, no edits`.
 - Stay flexible with `Pros` and `Cons`. Write one item inline: `Pros: simple`. When there are several items, make `Pros` or `Cons` a parent and put each item in a child. The two can differ within one option.
 - Keep the content's original stance. A note about what happened stays a description. Don't rewrite it into general advice.
-- Bold the term a node defines. Add a concrete example with real numbers when a rule is abstract.
+- Use bold (and italic or code where helpful) to highlight what the reader should focus on: key labels, decisions, defined terms, and takeaways. Add a concrete example with real numbers when a rule is abstract.
 - Put a source under the claim it supports, or group sources at the end of the branch.
 - When editing Tana, read the target first. Rewrite the existing nodes in place and put supporting detail in children. Preserve node IDs, fields, order, and source links unless asked to change them.
 - Use indentation for structure and native references for relationships. When a sentence names a relevant person, concept, project, or other existing node, reference it inline where it is mentioned. Use a standalone reference bullet only when the reference is itself the item, such as a source or a related note.
